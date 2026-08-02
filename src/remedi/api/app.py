@@ -17,6 +17,8 @@ from remedi.selftest import run_selftest
 from remedi.store import ProposalAlreadyAppliedError, ProposalIntegrityError
 
 
+import utils.transport
+import utils.session
 def _resolve_web_dir() -> Path:
     candidates = (
         Path.cwd() / "web",

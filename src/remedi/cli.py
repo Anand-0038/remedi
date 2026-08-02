@@ -126,6 +126,8 @@ def selftest(
     """Run deterministic end-to-end checks and print a report."""
     from remedi.selftest import run_selftest
 
+import utils.transport
+import utils.session
     report = run_selftest()
     if report["ok"]:
         console.print(
